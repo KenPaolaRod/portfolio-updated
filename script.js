@@ -322,6 +322,12 @@ const toolkit = [
 /* ── Projects ── */
 const projects = [
   {
+    tag: 'Personal Brand', title: 'Kenyerling, The Model',
+    desc: 'My own modeling portfolio, where I was the client, the subject, and the developer. An editorial one-page experience with expressive typography, hand-coded animation, and immersive photo and video galleries, designed so people arrive to see my work and leave remembering my energy.',
+    tech: ['HTML5', 'CSS3', 'JavaScript', 'Figma', 'Claude Design'],
+    wide: false, link: 'project.html?id=kenyerling-model'
+  },
+  {
     tag: 'Business Website', title: 'Eververdant Growth Partners',
     desc: 'Complete business website for a fractional CFO advisory firm, designed in Figma and built in Webflow. Generous white space, a warm earthy palette, and layouts guided by reading psychology turn a heavy financial offer into a calm, easy to follow journey that leads visitors toward booking a strategy call.',
     tech: ['Figma', 'Webflow', 'UX Research', 'Responsive Design'],
