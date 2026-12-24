@@ -322,6 +322,12 @@ const toolkit = [
 /* ── Projects ── */
 const projects = [
   {
+    tag: 'E-Commerce', title: 'Saredi Jewelry',
+    desc: 'Full e-commerce build for a Latin-inspired jewelry brand — Elementor + WooCommerce, custom CSS animations, structured product catalog, and Facebook Pixel integration.',
+    tech: ['WordPress', 'WooCommerce', 'Elementor', 'Custom CSS'],
+    wide: false, link: 'project.html?id=saredi-jewelry'
+  },
+  {
     tag: 'Personal Brand', title: 'Kenyerling, The Model',
     desc: 'My own modeling portfolio, where I was the client, the subject, and the developer. An editorial one-page experience with expressive typography, hand-coded animation, and immersive photo and video galleries, designed so people arrive to see my work and leave remembering my energy.',
     tech: ['HTML5', 'CSS3', 'JavaScript', 'Figma', 'Claude Design'],
@@ -346,12 +352,6 @@ const projects = [
     wide: false, link: 'project.html?id=musa-mindfulness'
   },
   {
-    tag: 'E-Commerce', title: 'Saredi Jewelry',
-    desc: 'Full e-commerce build for a Latin-inspired jewelry brand — Elementor + WooCommerce, custom CSS animations, structured product catalog, and Facebook Pixel integration.',
-    tech: ['WordPress', 'WooCommerce', 'Elementor', 'Custom CSS'],
-    wide: false, link: 'project.html?id=saredi-jewelry'
-  },
-  {
     tag: 'Lead Generation', title: 'Medellín Real Estate',
     desc: 'Bilingual (EN/ES) lead generation website for a Colombian real estate agency — HTML, CSS, JS & PHP, no CMS. JSON-based language switching and Google Ads optimized.',
     tech: ['HTML5', 'CSS3', 'JavaScript', 'PHP', 'JSON i18n'],
@@ -362,12 +362,6 @@ const projects = [
     desc: 'Vanilla JavaScript CRUD app with localStorage persistence — create, edit, and delete tasks that survive browser refreshes. Built to sharpen core JS skills.',
     tech: ['HTML5', 'CSS3', 'JavaScript', 'localStorage'],
     wide: false, link: 'project.html?id=crud-todo'
-  },
-  {
-    tag: 'API Integration', title: 'Javken Dashboard',
-    desc: 'Live stock market dashboard powered by a REST API — async JS, real-time data rendering, and interactive Canvas charts that load on ticker click.',
-    tech: ['HTML5', 'CSS3', 'JavaScript', 'REST API'],
-    wide: false, link: 'project.html?id=javken-dashboard'
   },
 ];
 const pgrid = document.getElementById('pgrid');

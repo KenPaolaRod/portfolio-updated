@@ -660,42 +660,6 @@ const DATA = [
     }
   },
   {
-    id:'javken-dashboard', tag:'API Integration', year:'2025',
-    title:['Javken','Dashboard'], role:'Solo Developer',
-    tech:['HTML5','CSS3','JavaScript','REST API','GitHub Pages'],
-    live:'https://kenpaolarod.github.io/dashboard/', color:'#4A9DB5', rgb:'74,157,181',
-    pvUrl:'kenpaolarod.github.io/dashboard',
-    pvContent:`<img src="imgs/projects/stockMarket.png" alt="Javken Stock Market Dashboard screenshot" style="width:100%;height:100%;object-fit:cover;object-position:top;display:block;" />`,
-    reto:{
-      headline:'Visualize live financial data without a finance background',
-      text:`The challenge was twofold: learn enough about financial markets to know <em>what</em> to display, then figure out <strong>how to fetch, parse, and render real stock data</strong> in a clean, usable interface — all with vanilla JavaScript and a free-tier API enforcing a hard 100 calls/day limit.`,
-      points:[
-        'Learn financial concepts from scratch: price, change %, market cap, volume, P/E ratio',
-        'Work within a 100 API calls/day hard limit on the free plan — every request had to count',
-        'Fetch and parse live market data using async/await and the Fetch API',
-        'Render interactive charts on card click with no chart library or external dependency',
-      ]
-    },
-    solucion:{
-      headline:'Research-first approach: financial literacy before a single line of code',
-      text:`Before writing any JavaScript, I spent time understanding what each financial metric actually means and why a trader would care about it. With that foundation, I designed a dashboard that surfaces the right data clearly. API calls are cached in sessionStorage to stay under the 100/day limit, and clicking any stock card renders a price history chart drawn directly to a <strong>Canvas element</strong> — no Chart.js, no dependencies.`,
-      cards:[
-        {ico:'<svg viewBox="0 0 24 24"><path d="M8 19a4 4 0 0 1-1-7.87A6 6 0 0 1 17 8a5 5 0 0 1 1 9.95"/><polyline points="8 14 12 18 16 14"/><line x1="12" y1="11" x2="12" y2="18"/></svg>',title:'Async Data Fetching',txt:'All market data loaded with async/await and the Fetch API — clean promise chains, proper error handling, and loading states throughout.'},
-        {ico:'<svg viewBox="0 0 24 24"><path d="M22 12A10 10 0 0 0 2 12"/><line x1="12" y1="12" x2="16" y2="8"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/></svg>',title:'Smart Call Budget',txt:'API requests are cached in sessionStorage and strategically batched to stay under the 100 calls/day free-tier limit without degrading UX.'},
-        {ico:'<svg viewBox="0 0 24 24"><line x1="3" y1="20" x2="21" y2="20"/><rect x="5" y="12" width="3" height="8"/><rect x="10" y="6" width="3" height="14"/><rect x="15" y="14" width="3" height="6"/></svg>',title:'Canvas Chart Rendering',txt:'Interactive price history charts rendered on card click using the HTML Canvas API — no Chart.js, no libraries, pure vanilla code.'},
-      ]
-    },
-    resultado:{
-      headline:'A live dashboard that fetches, renders, and respects its limits',
-      text:`Javken is a fully functional stock market dashboard that loads live data, renders interactive charts, and fits entirely within a zero-cost free API plan. More than a project, it was a deliberate exercise in learning a new domain, working within real constraints, and building something genuinely useful from scratch.`,
-      stats:[
-        {n:'100',   l:'Calls / Day',     desc:'Free-tier API budget respected — strategic caching keeps the full dashboard functional'},
-        {n:'0',     l:'Dependencies',    desc:'No chart libraries, no frameworks — all rendering done with vanilla JS and Canvas API'},
-        {n:'100%',  l:'Domain Research', desc:'Full financial market research phase completed before writing the first line of code'},
-      ]
-    }
-  },
-  {
     id:'saredi-jewelry', tag:'E-Commerce', year:'2024',
     title:['Saredi','Jewelry'], role:'WordPress Developer',
     tech:['WordPress','WooCommerce','Elementor','Custom CSS','Facebook Pixel'],
